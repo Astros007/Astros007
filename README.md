@@ -18,7 +18,7 @@ The fastest bike route can send you across a busy arterial. Safr breaks each rou
 
 I’m building an agent that reads what’s on screen and chooses its next move. One problem I’m working on is recognizing when a game actually starts. A playtester needs to get through the menus before it can tell you anything about the controls.
 
-### TCA Ticketing App
+### [TCA Ticketing App](https://apps.apple.com/app/tca-ticketing/id6796189326)
 Event staff used my check-in app at the door to verify tickets and manage entry for **2,000 attendees**.
 
 ## Research and hardware
