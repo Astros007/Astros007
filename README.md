@@ -1,82 +1,41 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Astros007/Astros007/main/assets/houston-route.svg" width="100%" alt="Sahisnu Adhikari · Houston, Texas · Software, robotics and urban technology"></p>
+![Sahisnu Adhikari · Houston, Texas · Software, robotics and applied research](https://raw.githubusercontent.com/Astros007/Astros007/main/assets/profile-atlas.svg)
 
-<p align="center">I’m a high school sophomore in Houston. Right now I’m working on how an AI agent learns its way around a game and how a navigation app chooses which streets to walk.</p>
+Two questions have taken up most of my coding time lately. How do you pick a better street to bike down? And how do you teach an agent to play a game it’s never seen?
 
-<p align="center"><a href="https://astros007.github.io/sahiadhikari.me/">Personal website</a> · <a href="https://github.com/Astros007?tab=repositories">GitHub repositories</a></p>
+[Personal website](https://astros007.github.io/sahiadhikari.me/) · [Research abstract](https://github.com/Astros007/sahiadhikari.me/blob/main/kidney-ct-scan-research-abstract.pdf) · [Repositories](https://github.com/Astros007?tab=repositories)
 
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Betester
-<sub>AI playtesting</sub>
-
-I’m building an agent that plays browser games, chooses its next move from what’s on screen, and flags potential gameplay bugs.
-
-</td>
-<td width="50%" valign="top">
+## Selected work
 
 ### [Safr](https://github.com/Astros007/Safr)
-<sub>Street routing</sub>
+*Walking and cycling navigation · Swift, JavaScript, OpenStreetMap, Valhalla*
 
-How much longer would it take to walk on better-lit streets? Safr compares the fastest route with one scored on lighting, crossings, sidewalks, and road speeds.
+The fastest bike route can send you across a busy arterial. Safr breaks each route into street segments and scores them using road speed, crossings, lighting, and sidewalk or bike-lane coverage. Riders can compare estimated exposure with travel time before choosing a route.
 
-`Swift` `JavaScript` `Valhalla`
+[Explore the source](https://github.com/Astros007/Safr) · [Read the routing tests](https://github.com/Astros007/Safr/blob/main/tests/safety.test.mjs)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Betester
+*Browser game playtesting · In development*
+
+I’m building an agent that reads what’s on screen and chooses its next move. One problem I’m working on is recognizing when a game actually starts. A playtester needs to get through the menus before it can tell you anything about the controls.
 
 ### TCA Ticketing App
-<sub>Event software</sub>
+Event staff used my check-in app at the door to verify tickets and manage entry for **2,000 attendees**.
 
-Event staff used the app to verify tickets and check in **2,000 attendees**.
+## Research and hardware
 
-</td>
-<td width="50%" valign="top">
+| Project | My work |
+| --- | --- |
+| [Kidney CT imaging](https://github.com/Astros007/sahiadhikari.me/blob/main/kidney-ct-scan-research-abstract.pdf) | I used Grad-CAM heatmaps during training to guide a kidney tumor classifier toward relevant features in CT scans. |
+| **data** · Cellulose filtration | I built an Arduino GIGA touchscreen instrument to track water level during gravity-fed filtration. Comparing repeated trials helps me study how water flows through a cellulose layer. |
+| [VEX Robotics · Team 285X](https://github.com/Astros007/sahiadhikari.me/blob/main/clubs.html) | I helped design and test our competition robot. Our team qualified for the **2026 VEX Robotics World Championship**. |
 
-### [Kidney CT imaging research](https://github.com/Astros007/sahiadhikari.me/blob/main/kidney-ct-scan-research-abstract.pdf)
-<sub>Machine learning</sub>
-
-I used Grad-CAM heatmaps during training to guide a kidney tumor classifier toward relevant features in CT scans.
-
-`Python` `TensorFlow`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### data
-<sub>Cellulose filtration</sub>
-
-I built a touchscreen instrument to track water level during gravity-fed filtration trials. I use the readings to compare runs and see how consistently the cellulose layer behaves.
-
-`C++` `Arduino GIGA R1 WiFi`
-
-</td>
-<td width="50%" valign="top">
-
-### FitRank
-<sub>Social app prototype</sub>
-
-Players submit outfit photos, earn style scores, and compare streaks in invite-only leaderboards.
-
-`JavaScript` `Node.js`
-
-</td>
-</tr>
-</table>
-
-## More projects
+<details>
+<summary><strong>More projects and technical skills</strong></summary>
 
 | Project | Description |
 | --- | --- |
+| **FitRank** | An outfit-scoring app with streaks and invite-only leaderboards. |
 | [GTA6Mafia](https://gta6mafia.org/) | Interactive fan-made atlas and game guide. |
-| [VEX Robotics — 285X](https://github.com/Astros007/sahiadhikari.me/blob/main/clubs.html) | Helped design and test our robot. Our team qualified for the 2026 VEX World Championship. |
 | [Clever Cardiacs](https://github.com/Astros007/sahiadhikari.me/blob/main/clever-cardiacs.html) | Pulse-monitoring prototype with a browser-based dashboard. |
 | [Flight-Tested Gliders](https://github.com/Astros007/sahiadhikari.me/blob/main/experience.html) | Glider design and testing at the MIT Beaver Works spring workshop. |
 | [ArachnoPhonics](https://github.com/Astros007/C2C-Summer-SDE) | Python word game developed through Code2College. |
@@ -89,6 +48,9 @@ Players submit outfit photos, earn style scores, and compare streaks in invite-o
 | --- | --- | --- |
 | Python, JavaScript, Java, Swift, Node.js, HTML/CSS | TensorFlow, Grad-CAM, OpenStreetMap, Valhalla | C++, Arduino, CAD, 3D printing |
 
+
+</details>
+
 ## Personal website
 
-[Explore my project demos, research, and technical experience](https://astros007.github.io/sahiadhikari.me/).
+[Explore my project demos, research, and workshop notes →](https://astros007.github.io/sahiadhikari.me/)
