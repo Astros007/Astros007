@@ -1,53 +1,94 @@
-# Sahisnu Adhikari
+<p align="center"><img src="https://raw.githubusercontent.com/Astros007/Astros007/main/assets/houston-route.svg" width="100%" alt="Sahisnu Adhikari · Houston, Texas · Software, robotics and urban technology"></p>
 
-I’m a high school developer in Houston, Texas. I work on software, applied AI, robotics, and urban technology.
+<p align="center">I’m a high school sophomore in Houston. Right now I’m working on how an AI agent learns its way around a game and how a navigation app chooses which streets to walk.</p>
 
-[Personal website](https://astros007.github.io/sahiadhikari.me/) · [Repositories](https://github.com/Astros007?tab=repositories)
+<p align="center"><a href="https://astros007.github.io/sahiadhikari.me/">Personal website</a> · <a href="https://github.com/Astros007?tab=repositories">GitHub repositories</a></p>
 
 ## Featured projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### Betester
-I’m building an AI playtesting tool that explores browser games and flags potential gameplay bugs.
+<sub>AI playtesting</sub>
+
+I’m building an agent that plays browser games, chooses its next move from what’s on screen, and flags potential gameplay bugs.
+
+</td>
+<td width="50%" valign="top">
 
 ### [Safr](https://github.com/Astros007/Safr)
-A walking and cycling navigation app that scores street segments using road speeds, crossings, sidewalks, and lighting. It shows how the lower-risk route compares with the fastest route.
+<sub>Street routing</sub>
 
-`JavaScript` · `Swift` · `OpenStreetMap` · `Valhalla`
+How much longer would it take to walk on better-lit streets? Safr compares the fastest route with one scored on lighting, crossings, sidewalks, and road speeds.
+
+`Swift` `JavaScript` `Valhalla`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### TCA Ticketing App
-An event check-in app used to verify tickets and manage entry for **2,000 attendees**.
+<sub>Event software</sub>
 
-### [Kidney CT Imaging Research](https://github.com/Astros007/sahiadhikari.me/blob/main/kidney-ct-scan-research-abstract.pdf)
-I trained a kidney tumor classification model on CT scans using Grad-CAM heatmaps to guide its attention toward tumor features.
+Event staff used the app to verify tickets and check in **2,000 attendees**.
 
-`Python` · `TensorFlow` · `Grad-CAM`
+</td>
+<td width="50%" valign="top">
 
-### data — Cellulose Filtration Instrumentation
-Arduino-based instrumentation for gravity-fed cellulose filtration experiments, with a touchscreen dashboard for comparing water-level measurements across trials and checking repeatability.
+### [Kidney CT imaging research](https://github.com/Astros007/sahiadhikari.me/blob/main/kidney-ct-scan-research-abstract.pdf)
+<sub>Machine learning</sub>
 
-`C++` · `Arduino GIGA R1 WiFi`
+I used Grad-CAM heatmaps during training to guide a kidney tumor classifier toward relevant features in CT scans.
+
+`Python` `TensorFlow`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### data
+<sub>Cellulose filtration</sub>
+
+I built a touchscreen instrument to track water level during gravity-fed filtration trials. I use the readings to compare runs and see how consistently the cellulose layer behaves.
+
+`C++` `Arduino GIGA R1 WiFi`
+
+</td>
+<td width="50%" valign="top">
 
 ### FitRank
-Social app prototype with outfit image scoring, streaks, and invite-only leaderboards. Private source.
+<sub>Social app prototype</sub>
 
-`JavaScript` · `Node.js`
+Players submit outfit photos, earn style scores, and compare streaks in invite-only leaderboards.
 
-## Other projects
+`JavaScript` `Node.js`
+
+</td>
+</tr>
+</table>
+
+## More projects
 
 | Project | Description |
 | --- | --- |
 | [GTA6Mafia](https://gta6mafia.org/) | Interactive fan-made atlas and game guide. |
-| [VEX Robotics — 285X](https://github.com/Astros007/sahiadhikari.me/blob/main/clubs.html) | Robot design and testing; team qualified for the 2026 VEX World Championship. |
+| [VEX Robotics — 285X](https://github.com/Astros007/sahiadhikari.me/blob/main/clubs.html) | Helped design and test our robot. Our team qualified for the 2026 VEX World Championship. |
 | [Clever Cardiacs](https://github.com/Astros007/sahiadhikari.me/blob/main/clever-cardiacs.html) | Pulse-monitoring prototype with a browser-based dashboard. |
 | [Flight-Tested Gliders](https://github.com/Astros007/sahiadhikari.me/blob/main/experience.html) | Glider design and testing at the MIT Beaver Works spring workshop. |
 | [ArachnoPhonics](https://github.com/Astros007/C2C-Summer-SDE) | Python word game developed through Code2College. |
 | [Easy Free UGC Double Luck](https://www.roblox.com/games/18908909465/Easy-Free-UGC-Double-Luck) | Published Roblox game. |
 | [Launch Console](https://github.com/Astros007/launch-console) | Python command-line interface with input validation. |
 
-## Technical skills
+## Tools I use
 
-Python, JavaScript, Java, C++, Swift, HTML/CSS, Node.js, TensorFlow, Arduino, CAD and 3D printing.
+| Software | Machine learning and maps | Hardware and fabrication |
+| --- | --- | --- |
+| Python, JavaScript, Java, Swift, Node.js, HTML/CSS | TensorFlow, Grad-CAM, OpenStreetMap, Valhalla | C++, Arduino, CAD, 3D printing |
 
 ## Personal website
 
-[Explore my projects, research and technical experience](https://astros007.github.io/sahiadhikari.me/).
+[Explore my project demos, research, and technical experience](https://astros007.github.io/sahiadhikari.me/).
