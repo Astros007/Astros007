@@ -40,7 +40,6 @@ Event staff used my check-in app at the door to verify tickets and manage entry 
 | [Flight-Tested Gliders](https://github.com/Astros007/sahiadhikari.me/blob/main/experience.html) | Glider design and testing at the MIT Beaver Works spring workshop. |
 | [ArachnoPhonics](https://github.com/Astros007/C2C-Summer-SDE) | Python word game developed through Code2College. |
 | [Easy Free UGC Double Luck](https://www.roblox.com/games/18908909465/Easy-Free-UGC-Double-Luck) | Published Roblox game. |
-| [Launch Console](https://github.com/Astros007/launch-console) | Python command-line interface with input validation. |
 
 ## Tools I use
 
