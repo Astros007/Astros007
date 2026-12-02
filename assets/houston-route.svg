@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 205" role="img" aria-labelledby="title">
+<title id="title">Sahisnu Adhikari · Houston, Texas</title>
+<defs><pattern id="streets" width="52" height="35" patternUnits="userSpaceOnUse" patternTransform="rotate(-21)"><rect x="3" y="3" width="46" height="29" rx="3" fill="#1b373e" stroke="#345059"/></pattern><linearGradient id="fade"><stop offset="0.38" stop-color="#102931"/><stop offset="1" stop-color="#102931" stop-opacity="0"/></linearGradient></defs>
+<rect width="960" height="205" fill="#102931"/><rect x="400" width="560" height="205" fill="url(#streets)"/>
+<path d="M560 206l83-32 12-46 85-32 28 11 64-25 17-43 62-24" fill="none" stroke="#66e0bf" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="911" cy="15" r="7" fill="#ffce87"/><rect width="960" height="205" fill="url(#fade)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="42" y="55" font-size="15" letter-spacing="3" fill="#81e4c9">HOUSTON, TEXAS</text><text x="40" y="123" font-size="57" font-weight="700" fill="#f8f4e9">Sahisnu Adhikari</text><text x="43" y="164" font-size="21" fill="#c4d6d7">Software, robotics and urban technology</text></g></svg>
